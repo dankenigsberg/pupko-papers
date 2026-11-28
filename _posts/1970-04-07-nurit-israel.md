@@ -32,16 +32,16 @@ tags:
 
 <figure class="half">
     <a  href="/pupko-papers/assets/images/1970-04-07-wedding1.jpg">
-    <img src="/pupko-papers/assets/images/1970-04-07-wedding1"></a>
+    <img src="/pupko-papers/assets/images/1970-04-07-wedding1.jpg"></a>
     <a  href="/pupko-papers/assets/images/1970-04-07-wedding2.jpg">
-    <img src="/pupko-papers/assets/images/1970-04-07-wedding2"></a>
+    <img src="/pupko-papers/assets/images/1970-04-07-wedding2.jpg"></a>
     <a  href="/pupko-papers/assets/images/1970-04-07-wedding3.jpg">
-    <img src="/pupko-papers/assets/images/1970-04-07-wedding3"></a>
+    <img src="/pupko-papers/assets/images/1970-04-07-wedding3.jpg"></a>
     <a  href="/pupko-papers/assets/images/1970-04-07-wedding4.jpg">
-    <img src="/pupko-papers/assets/images/1970-04-07-wedding4"></a>
+    <img src="/pupko-papers/assets/images/1970-04-07-wedding4.jpg"></a>
     <a  href="/pupko-papers/assets/images/1970-04-07-wedding5.jpg">
-    <img src="/pupko-papers/assets/images/1970-04-07-wedding5"></a>
+    <img src="/pupko-papers/assets/images/1970-04-07-wedding5.jpg"></a>
     <a  href="/pupko-papers/assets/images/1970-04-07-wedding6.jpg">
-    <img src="/pupko-papers/assets/images/1970-04-07-wedding6"></a>
+    <img src="/pupko-papers/assets/images/1970-04-07-wedding6.jpg"></a>
 </figure>
 
