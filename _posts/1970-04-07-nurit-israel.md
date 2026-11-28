@@ -29,3 +29,19 @@ tags:
 
 רבקה וזאב  
 קניגסברג
+
+<figure class="half">
+    <a  href="/pupko-papers/assets/images/1970-04-07-wedding1.jpg">
+    <img src="/pupko-papers/assets/images/1970-04-07-wedding1"></a>
+    <a  href="/pupko-papers/assets/images/1970-04-07-wedding2.jpg">
+    <img src="/pupko-papers/assets/images/1970-04-07-wedding2"></a>
+    <a  href="/pupko-papers/assets/images/1970-04-07-wedding3.jpg">
+    <img src="/pupko-papers/assets/images/1970-04-07-wedding3"></a>
+    <a  href="/pupko-papers/assets/images/1970-04-07-wedding4.jpg">
+    <img src="/pupko-papers/assets/images/1970-04-07-wedding4"></a>
+    <a  href="/pupko-papers/assets/images/1970-04-07-wedding5.jpg">
+    <img src="/pupko-papers/assets/images/1970-04-07-wedding5"></a>
+    <a  href="/pupko-papers/assets/images/1970-04-07-wedding6.jpg">
+    <img src="/pupko-papers/assets/images/1970-04-07-wedding6"></a>
+</figure>
+
