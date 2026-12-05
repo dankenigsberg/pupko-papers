@@ -27,4 +27,12 @@ tags:
 
 [השולחן העגול](/pupko-papers{% post_url 1959-05-05-nordau-64-table %}) עמד בפינה הצפון מערבית של החדר הזה.
 
+## בבוגרשוב?
+ייתכן שחנה ורבקה מצולמות כאן על הספה בבית של חנה ברחוב בוגרשוב.
+ייתכן שבגב התמונה כתוב 1960.
+
+<figure class="half">
+    <a href="/pupko-papers/assets/images/1960-05-05-chana-rivka-bugrashov.jpg"><img src="/pupko-papers/assets/images/1960-05-05-chana-rivka-bugrashov.jpg" alt="חנה ורבקה"></a>
+    <a href="/pupko-papers/assets/images/1960-05-05-chana-rivka-bugrashov-back.jpg"><img src="/pupko-papers/assets/images/1960-05-05-chana-rivka-bugrashov-back.jpg" alt="גב התצלום עם כיתוב בכתב יד"></a>
+</figure>
 
