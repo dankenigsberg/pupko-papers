@@ -17,9 +17,13 @@ tags:
 בסבא זאב על הצטרפותו
 לפרויקט הקולוניאליסטי בפלשתינה.
 
-[![נחום וזאב](/pupko-papers/photos/naum-and-welwl.jpg)](/pupko-papers/photos/naum-and-welwl.jpg)
+<figure class="third">
+    <a href="/pupko-papers/photos/naum-and-welwl.jpg">
+        <img src="/pupko-papers/photos/naum-and-welwl.jpg" alt="נחום וזאב">
+    </a>
+</figure>
 
-אינני מבין מדוע נחום מזכיר את כְווֹלֶס. לפי [ויקיפדיה בפולנית](https://pl.wikipedia.org/wiki/Rafael_Chwoles), רפאל כוולס היה אומן יהודי וילנאי בן גילם של זאב ונחום. הוא  אף הציג ב-1935 במסגרת כנס עולמי של [ייווא](https://he.wikipedia.org/wiki/%D7%99%D7%99%D7%95%D7%95%D7%90), שבו ודאי ביקרו גם זאב ונחום. אולי נחום קיווה לקבל ממנו עבודה.
+אינני בטוח מדוע נחום מזכיר את כְווֹלֶס. לפי [ויקיפדיה בפולנית](https://pl.wikipedia.org/wiki/Rafael_Chwoles), רפאל כוולס היה אומן יהודי וילנאי בן גילם של זאב ונחום. הוא  אף הציג ב-1935 במסגרת כנס עולמי של [ייווא](https://he.wikipedia.org/wiki/%D7%99%D7%99%D7%95%D7%95%D7%90), שבו ודאי ביקרו גם זאב ונחום. אולי נחום קיווה לקבל ממנו עבודה.
 
 איני בטוח מה כוונתו של נחום ב"הפקה של מקל לבן".
 
