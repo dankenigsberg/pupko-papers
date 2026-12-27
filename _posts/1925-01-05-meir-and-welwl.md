@@ -7,9 +7,9 @@ tags:
   - zeev
 ---
 
-![שני הילדים בתצלום](/pupko-papers/assets/images/1925-01-05-meir-and-velvel.jpg)
+![שני הילדים בתצלום](/pupko-papers/assets/images/1925-01-05-meir-and-welwl.jpg)
 
-![גב התצלום והכיתוב בעברית לצדו](/pupko-papers/assets/images/1925-01-05-meir-and-velvel-back.jpg)
+![גב התצלום והכיתוב בעברית לצדו](/pupko-papers/assets/images/1925-01-05-meir-and-welwl-back.jpg)
 
 זאב, מימין, לצד מאיר מרמינסקי.
 שני הילדים נראים כבני 10–12. התאריך מנוחש על פי הגיל והלבוש החורפי.
