@@ -65,6 +65,22 @@ tags:
 
 [סריקת גב התמונה](/pupko-papers/assets/images/1975-04-15-europe-trip-006-back.jpg)
 
+![ונציה — ככר סן מרקו](/pupko-papers/assets/images/1975-04-15-europe-trip-031.jpg)
+
+ונציה\
+ככר סן מרקו\
+אפריל 1975
+
+[סריקת גב התמונה](/pupko-papers/assets/images/1975-04-15-europe-trip-031-back.jpg)
+
+![ונציה — ככר מרקו הקדוש](/pupko-papers/assets/images/1975-04-15-europe-trip-032.jpg)
+
+ונציה\
+ככר מרקו הקדוש\
+אפריל 1975
+
+[סריקת גב התמונה](/pupko-papers/assets/images/1975-04-15-europe-trip-032-back.jpg)
+
 ![אמלפי, איטליה](/pupko-papers/assets/images/1975-04-15-europe-trip-019.jpg)
 
 אמלפי, איטליה\
@@ -152,6 +168,14 @@ tags:
 אפריל 1975
 
 [סריקת גב התמונה](/pupko-papers/assets/images/1975-04-15-europe-trip-012-back.jpg)
+
+![פריס — כנסית נוטר דם](/pupko-papers/assets/images/1975-04-15-europe-trip-033.jpg)
+
+פריס\
+כנסית נוטר דם\
+אפריל 1975
+
+[סריקת גב התמונה](/pupko-papers/assets/images/1975-04-15-europe-trip-033-back.jpg)
 
 ### הולנד
 
@@ -260,6 +284,13 @@ tags:
 אפריל 1975
 
 [סריקת גב התמונה](/pupko-papers/assets/images/1975-04-15-europe-trip-029-back.jpg)
+
+![אקרופוליס, אתונה](/pupko-papers/assets/images/1975-04-15-europe-trip-034.jpg)
+
+אקרופוליס, אתונה\
+אפריל 1975
+
+[סריקת גב התמונה](/pupko-papers/assets/images/1975-04-15-europe-trip-034-back.jpg)
 
 ![אמפיתיאטרון, אתונה](/pupko-papers/assets/images/1975-04-15-europe-trip-030.jpg)
 
